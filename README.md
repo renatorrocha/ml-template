@@ -5,7 +5,7 @@ Template para projetos de Machine Learning usando [uv](https://github.com/astral
 ## 📋 Pré-requisitos
 
 - Python 3.11+
-- [uv](https://github.com/astral.sh/uv) instalado
+- [uv](https://docs.astral.sh/uv/) instalado
 
 ## 🚀 Como usar
 
